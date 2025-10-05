@@ -1,0 +1,418 @@
+/* =================================
+   BHAVYA - PROFESSIONAL COLOR PALETTE & STYLES
+   =================================
+*/
+
+/* Step 1: Define all our colors in one place */
+:root {
+    --primary-red: #d9886b; /* <-- IMPORTANT: You can change this to #E74C3C or #A93226 if they match your logo better */
+    --accent-gold: #F39C12;
+    --dark-text: #2C3E50;
+    --background-light: #FFFFFF;
+    --light-gray: #ECF0F1;
+    --white-text: #FFFFFF;
+}
+
+/* General Body Styling (Resets and Fonts) */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-light);
+    color: var(--dark-text);
+}
+
+/* Header Styling */
+header {
+    background-color: var(--primary-red);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Logo Styling */
+.logo a {
+    text-decoration: none;
+}
+
+.logo img {
+    height: 50px;
+    vertical-align: middle;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Navigation Menu Styling */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: var(--white-text);
+    text-decoration: none;
+    font-size: 18px;
+    padding: 5px 0;
+    position: relative;
+    transition: color 0.3s ease; /* Smooth transition for hover */
+}
+
+nav ul li a:hover {
+    color: var(--accent-gold); /* Use gold for hover */
+}
+
+/* Action Buttons Wrapper */
+.action-buttons {
+    display: flex;
+    align-items: center;
+}
+
+/* Donate Button Styling (Primary) */
+.donate-button {
+    background-color: var(--accent-gold); /* Use gold for the primary button */
+    color: var(--white-text);
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.donate-button:hover {
+    background-color: #d48c11; /* A slightly darker gold */
+}
+
+/* Log In Button Styling (Secondary) */
+.login-button {
+    color: var(--white-text);
+    text-decoration: none;
+    padding: 8px 25px;
+    border: 2px solid var(--white-text);
+    border-radius: 5px;
+    font-weight: bold;
+    margin-left: 15px;
+    transition: all 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: var(--white-text);
+    color: var(--primary-red);
+}
+/* =================================
+   HERO SECTION & SLIDER STYLES
+   =================================
+*/
+.hero {
+    width: 100%;
+    height: 80vh; /* 80% of the viewport height */
+    position: relative;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    position: relative; /* Needed for positioning the text overlay */
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* This makes the image cover the whole area without stretching */
+}
+
+/* Text overlay on the slide */
+.slide-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7); /* Makes text readable on any image */
+    padding: 20px;
+    background-color: rgba(0,0,0,0.3); /* A subtle dark background for the text */
+    border-radius: 10px;
+    max-width: 60%;
+}
+
+.slide-text h2 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.slide-text p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.slide-text .button {
+    background-color: var(--accent-gold);
+    color: var(--white-text);
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.slide-text .button:hover {
+    background-color: #d48c11; /* Darker gold */
+}
+
+/* Styling for the slider arrows */
+.swiper-button-next, .swiper-button-prev {
+    color: var(--accent-gold) !important; /* Make the arrows our gold color */
+}
+
+/* Styling for the pagination dots */
+.swiper-pagination-bullet-active {
+    background-color: var(--accent-gold) !important; /* Make the active dot gold */
+}
+
+
+     /* =================================
+     THE HEART OF BHAVYA SECTION STYLES
+     ================================= */
+/* =================================
+     THE BHAVYA ORBIT SECTION STYLES
+     ================================= */
+/* =================================
+     DEFINITIVE INTRODUCTION SECTION STYLES
+     ================================= */
+/* =================================
+     DEFINITIVE INTRODUCTION SECTION STYLES
+     ================================= */
+/* =================================
+     DEFINITIVE INTRODUCTION SECTION STYLES
+     ================================= */
+/* =================================
+     DEFINITIVE INTRODUCTION SECTION STYLES
+     ================================= */
+.intro-section {
+    position: relative;
+    width: 100%;
+    overflow-x: hidden;
+    background-image: linear-gradient(to bottom, #FFF1F2, #FFFBEB);
+    padding: 100px 0;
+}
+.intro-section::before, .intro-section::after {
+    content: ''; position: absolute; border-radius: 50%; opacity: 0.25; filter: blur(80px); z-index: 0;
+}
+.intro-section::before { width: 500px; height: 500px; background-color: #fecdd3; top: -150px; left: -150px; }
+.intro-section::after { width: 400px; height: 400px; background-color: #fde68a; bottom: -100px; right: -100px; }
+
+.intro-container {
+    max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; padding: 0 24px; text-align: center;
+}
+.eyebrow {
+    display: inline-block; padding: 8px 16px; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; color: #E11D48; background-color: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 9999px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); margin-bottom: 24px;
+}
+.intro-heading {
+    font-family: 'Poppins', system-ui, sans-serif; font-size: clamp(2.5rem, 5vw, 4rem); color: #0F172A; line-height: 1.2; margin-bottom: 24px;
+}
+.intro-paragraph {
+    max-width: 70ch; margin: 0 auto 48px auto; font-size: 1.125rem; line-height: 1.7;
+}
+.pillars-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-bottom: 48px;
+}
+.pillar-card {
+    background-color: #FFFFFF; padding: 24px; border-radius: 12px; border: 1px solid #E5E7EB; box-shadow: 0 4px 10px rgba(0,0,0,0.05); transition: transform 0.3s ease, box-shadow 0.3s ease; text-align: left;
+}
+.pillar-card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+.pillar-card .icon { font-size: 24px; margin-bottom: 16px; display: block; color: #E11D48; }
+.pillar-card h3 { font-family: 'Poppins', system-ui, sans-serif; color: #0F172A; font-size: 1.25rem; margin-bottom: 8px; }
+
+.sdg-container {
+    display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin-bottom: 48px;
+}
+.sdg-label { font-size: 14px; font-weight: 500; color: #334155; }
+.sdg-badge { background-color: #FFFFFF; border: 1px solid #E5E7EB; padding: 8px 12px; border-radius: 9999px; display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; }
+.sdg-badge .sdg-color-box { width: 16px; height: 16px; border-radius: 4px; }
+.sdg-3 { background-color: #4C9F38; }
+.sdg-4 { background-color: #C5192D; }
+.sdg-5 { background-color: #FF3A21; }
+
+.cta-buttons {
+    display: flex; justify-content: center; align-items: center; gap: 16px; margin-bottom: 80px;
+}
+.button { padding: 12px 24px; border-radius: 9999px; font-weight: 500; text-decoration: none; transition: box-shadow 0.3s ease, transform 0.3s ease; display: inline-block; border: 1px solid transparent; }
+.button:focus-visible { outline: 2px solid #E11D48; outline-offset: 2px; }
+.button-primary { background-color: #E11D48; color: #FFFFFF; }
+.button-primary:hover { box-shadow: 0 8px 20px rgba(225, 29, 72, 0.2); transform: translateY(-2px); }
+.button-secondary { background-color: #FFFFFF; color: #0F172A; border-color: #E5E7EB; }
+.button-secondary:hover { box-shadow: 0 8px 20px rgba(0,0,0,0.08); transform: translateY(-2px); }
+
+.swap-carousel {
+    position: relative; height: 420px; display: flex; justify-content: center; align-items: center;
+}
+.card {
+    position: absolute; width: 320px; height: 400px; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1), opacity 600ms ease, box-shadow 600ms ease; cursor: pointer;
+}
+.card img { width: 100%; height: 100%; object-fit: cover; }
+.pos-center { transform: translateX(0) scale(1.08); opacity: 1; z-index: 3; box-shadow: 0 20px 50px rgba(0,0,0,0.2); }
+.pos-left { transform: translateX(-40%) scale(0.88); opacity: 0.85; z-index: 2; }
+.pos-right { transform: translateX(40%) scale(0.88); opacity: 0.85; z-index: 2; }
+.card .meta { position: absolute; bottom: 0; left: 0; width: 100%; padding: 24px; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); color: #FFFFFF; text-align: left; }
+.card .meta h3, .card .meta p, .card .meta .btn { opacity: 0; transform: translateY(10px); transition: opacity 400ms ease 100ms, transform 400ms ease 100ms; }
+.card.pos-center .meta h3, .card.pos-center .meta p, .card.pos-center .meta .btn { opacity: 1; transform: translateY(0); }
+.card .meta h3 { margin-bottom: 8px; font-family: 'Poppins', system-ui, sans-serif; font-size: 1.5rem; }
+.card .meta p { margin-bottom: 16px; }
+.card .meta .btn { display: inline-block; background-color: #F59E0B; color: #111827; padding: 8px 16px; border-radius: 9999px; text-decoration: none; font-weight: 500; transition: background-color 0.3s ease, transform 0.3s ease; }
+.card .meta .btn:hover { background-color: #d97706; transform: translateY(-2px); }
+
+@media (max-width: 768px) {
+    .swap-carousel { height: auto; flex-direction: column; gap: 24px; }
+    .card { position: relative; width: 100%; max-width: 400px; transform: none !important; opacity: 1 !important; }
+    .card .meta h3, .card .meta p, .card .meta .btn { opacity: 1; transform: none; }
+}
+/* =================================
+     IMPACT IN NUMBERS SECTION STYLES (UPGRADED)
+     ================================= */
+.impact-section {
+    padding: 80px 20px;
+    position: relative; /* Crucial for the background overlay */
+    text-align: center;
+    color: var(--white-text);
+    background-image: url('./images/temp\ bg\ img.jpeg'); /* Your background image */
+    background-size: cover; /* Cover the entire section */
+    background-position: center center; /* Center the image */
+    background-attachment: fixed; /* Cool parallax effect on scroll */
+}
+
+/* This creates the dark red overlay for readability */
+.impact-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--primary-red);
+    opacity: 0.85; /* Adjust this value (0.0 to 1.0) to make it more or less transparent */
+    z-index: 1;
+}
+
+/* We need to make sure our content sits on top of the overlay */
+.impact-section .container, .impact-section .impact-cta {
+    position: relative;
+    z-index: 2;
+}
+
+.impact-section .container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-bottom: 60px; /* Space between the stats and the CTA */
+}
+
+.impact-stat {
+    flex-basis: 22%;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for hover */
+}
+
+/* The interactive hover effect */
+.impact-stat:hover {
+    transform: scale(1.05); /* Slightly enlarge the card */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3); /* Add a more prominent shadow */
+    background-color: rgba(255,255,255,0.05); /* A very subtle highlight */
+    border-radius: 10px;
+}
+
+.impact-stat i {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.impact-number {
+    font-size: 52px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+}
+
+.impact-label {
+    font-size: 18px;
+    font-weight: normal;
+    margin: 0;
+}
+
+/* NEW: Call to Action Styles */
+.impact-cta h3 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* A new primary button style */
+.button {
+    background-color: var(--accent-gold);
+    color: var(--white-text);
+    padding: 15px 40px; /* Make it bigger and more prominent */
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.button:hover {
+    transform: translateY(-3px); /* Make it "lift" on hover */
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+/* =================================
+     IMPACT STORIES SECTION STYLES
+     ================================= */
+.impact-stories-section {
+    padding: 80px 20px;
+    background-color: var(--background-light);
+}
+.spotlight-heading { text-align: center; margin-bottom: 60px; }
+.spotlight-heading .eyebrow {
+    display: inline-block; padding: 8px 16px; font-size: 12px; font-weight: 500; letter-spacing: 0.12em; color: var(--primary-accent); background-color: var(--surface-white); border: 1px solid var(--surface-border); border-radius: 9999px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); margin-bottom: 24px;
+}
+.spotlight-heading h2 { font-family: var(--font-heading); font-size: 36px; color: var(--dark-text); margin-bottom: 15px; }
+.spotlight-heading p { max-width: 600px; margin: 0 auto; }
+
+.spotlight-content { display: flex; gap: 60px; align-items: flex-start; }
+.spotlight-image-col { flex: 1; }
+.spotlight-image-col img { width: 100%; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.15); transition: opacity 0.5s ease; }
+
+.spotlight-text-col { flex: 1.2; }
+.story-tags { display: flex; gap: 10px; margin-bottom: 15px; }
+.story-tag { background-color: var(--light-gray); color: var(--body-text); padding: 5px 12px; border-radius: 9999px; font-size: 14px; font-weight: 500; }
+.spotlight-text-col h3 { font-family: var(--font-heading); font-size: 32px; margin-bottom: 15px; transition: opacity 0.5s ease; }
+.spotlight-text-col p { font-size: 18px; line-height: 1.7; margin-bottom: 30px; transition: opacity 0.5s ease; }
+.story-controls { display: flex; gap: 16px; margin-bottom: 40px; }
+
+.up-next-container { border-top: 1px solid var(--surface-border); padding-top: 20px; }
+.up-next-container h4 { font-family: var(--font-heading); margin-bottom: 15px; }
+.up-next-items { display: flex; gap: 15px; }
+.next-item { flex: 1; cursor: pointer; }
+.next-item img { width: 100%; height: 80px; object-fit: cover; border-radius: 8px; margin-bottom: 8px; transition: opacity 0.5s ease; }
+.next-item span { font-weight: 500; transition: opacity 0.5s ease; }
+
+.view-all-stories { text-align: center; margin-top: 60px; }
+.view-all-stories a { font-weight: bold; color: var(--primary-red); text-decoration: none; font-size: 18px; }
+
+/* Animation classes */
+.story-element-fade-out { opacity: 0 !important; }
+
